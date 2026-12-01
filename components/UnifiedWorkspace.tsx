@@ -19,7 +19,7 @@ import {
 
 export function UnifiedWorkspace() {
   return (
-    <section className="border-t border-border bg-background py-24 lg:py-32 overflow-hidden">
+    <section id="workspace" className="border-t border-border bg-background py-24 lg:py-32 overflow-hidden">
       <div className="mx-auto max-w-[90rem] px-6 lg:px-8">
         <div className="mb-16 text-center max-w-3xl mx-auto">
           <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl mb-4">

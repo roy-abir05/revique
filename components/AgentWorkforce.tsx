@@ -50,7 +50,7 @@ const executionLogs = [
 
 export function AgentWorkforce() {
   return (
-    <section className="border-t border-border bg-background py-24 lg:py-32 overflow-hidden">
+    <section id="agents" className="border-t border-border bg-background py-24 lg:py-32 overflow-hidden">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="mb-16 md:mb-20 grid grid-cols-1 gap-8 lg:grid-cols-2 lg:items-end">
           <div>

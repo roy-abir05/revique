@@ -6,7 +6,7 @@ import { ArrowRight } from "lucide-react";
 
 export function FinalCTA() {
   return (
-    <section className="border-t border-border bg-background py-32 lg:py-48">
+    <section id="early-access" className="border-t border-border bg-background py-32 lg:py-48">
       <div className="mx-auto max-w-4xl px-6 text-center lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
