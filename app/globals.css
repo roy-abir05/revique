@@ -3,20 +3,18 @@
 @theme inline {
   /* Deep, pure canvas inspired by elite dev-tools */
   --color-background: #030303;
-  --color-surface: #0f0f11;
+  --color-surface: #0a0c14;
 
-  /* High-contrast Sanzo Wada bone-white for readability */
+  /* High-contrast bone-white for readability */
   --color-foreground: #f4f4f5;
   --color-muted: #8a8f98;
 
   /* Ultra-thin, barely-there structural separations */
   --color-border: #1f232b;
 
-  /* The "Execution" Accents: 
-     A sharp technical acid-green for primary actions, 
-     and a muted cobalt for secondary states. */
-  --color-accent: #d4ff2a;
-  --color-secondary-accent: #4a5ee8;
+  /* Updated Accents: Shifted from harsh electric blue to a soothing indigo/purple */
+  --color-accent: #4f55e5;
+  --color-secondary-accent: #38bdf8;
 
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
