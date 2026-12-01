@@ -1,8 +1,9 @@
 // components/Hero.tsx
 "use client";
 
+import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowRight, Terminal } from "lucide-react";
+import { ArrowDown, Terminal } from "lucide-react";
 
 export function Hero() {
   return (
@@ -38,13 +39,17 @@ export function Hero() {
 
           {/* CTAs */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <button className="flex w-full sm:w-auto items-center justify-center gap-2 bg-accent px-8 py-3.5 text-sm font-bold text-black transition-all hover:brightness-110 active:scale-95">
-              Get Early Access
-              <ArrowRight className="h-4 w-4" />
-            </button>
-            <button className="flex w-full sm:w-auto items-center justify-center gap-2 border border-border bg-surface px-8 py-3.5 text-sm font-medium text-foreground transition-colors hover:bg-border/50">
-              Explore the Platform
-            </button>
+            <Link href="#early-access">
+              <button className="flex w-full sm:w-auto items-center justify-center gap-2 bg-accent px-8 py-3.5 text-sm font-bold text-black transition-all hover:brightness-110 active:scale-95">
+                Get Early Access
+                <ArrowDown className="h-4 w-4" />
+              </button>
+            </Link>
+            <Link href="#problem">
+              <button className="flex w-full sm:w-auto items-center justify-center gap-2 border border-border bg-surface px-8 py-3.5 text-sm font-medium text-foreground transition-colors hover:bg-border/50">
+                Explore the Platform
+              </button>
+            </Link>
           </div>
         </motion.div>
 
