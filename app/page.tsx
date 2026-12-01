@@ -6,7 +6,7 @@ import { HowItWorks } from "@/components/HowItWorks";
 import { AgentWorkforce } from "@/components/AgentWorkforce";
 import { UnifiedWorkspace } from "@/components/UnifiedWorkspace";
 import { FinalCTA } from "@/components/FinalCTA";
-// import { Footer } from "@/components/Footer";
+import { Footer } from "@/components/Footer";
 
 export default function Home() {
   return (
@@ -19,7 +19,7 @@ export default function Home() {
       <AgentWorkforce />
       <UnifiedWorkspace />
       <FinalCTA />
-      {/* <Footer /> */}
+      <Footer />
     </main>
   );
 }
