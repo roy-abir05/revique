@@ -1,8 +1,10 @@
+// components/Navbar.tsx
 "use client";
 
 import Link from "next/link";
-import { Menu } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { useState } from "react";
+import { motion, AnimatePresence } from "framer-motion";
 
 export function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -66,65 +68,100 @@ export function Navbar() {
           </Link>
         </div>
 
-        {/* Mobile Menu Toggle */}
+        {/* Mobile Menu Toggle (Animated Icon) */}
         <div className="md:hidden flex items-center">
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="text-foreground"
+            className="relative h-6 w-6 text-foreground outline-none"
+            aria-label="Toggle Menu"
           >
-            <Menu className="h-6 w-6" />
+            <AnimatePresence mode="wait">
+              {isMobileMenuOpen ? (
+                <motion.div
+                  key="close"
+                  initial={{ opacity: 0, rotate: -90 }}
+                  animate={{ opacity: 1, rotate: 0 }}
+                  exit={{ opacity: 0, rotate: 90 }}
+                  transition={{ duration: 0.2 }}
+                  className="absolute inset-0"
+                >
+                  <X className="h-6 w-6" />
+                </motion.div>
+              ) : (
+                <motion.div
+                  key="menu"
+                  initial={{ opacity: 0, rotate: 90 }}
+                  animate={{ opacity: 1, rotate: 0 }}
+                  exit={{ opacity: 0, rotate: -90 }}
+                  transition={{ duration: 0.2 }}
+                  className="absolute inset-0"
+                >
+                  <Menu className="h-6 w-6" />
+                </motion.div>
+              )}
+            </AnimatePresence>
           </button>
         </div>
       </div>
 
-      {/* Mobile Menu */}
-      {isMobileMenuOpen && (
-        <div className="md:hidden border-t border-border bg-surface px-6 py-4 flex flex-col gap-4">
-          <Link
-            onClick={closeMenu}
-            href="#problem"
-            className="text-sm font-medium text-muted hover:text-foreground"
+      {/* Mobile Menu Dropdown (Animated Drawer) */}
+      <AnimatePresence>
+        {isMobileMenuOpen && (
+          <motion.div
+            initial={{ opacity: 0, height: 0 }}
+            animate={{ opacity: 1, height: "auto" }}
+            exit={{ opacity: 0, height: 0 }}
+            transition={{ duration: 0.3, ease: "easeInOut" }}
+            className="md:hidden overflow-hidden border-t border-border bg-surface origin-top"
           >
-            The Problem
-          </Link>
-          <Link
-            onClick={closeMenu}
-            href="#product"
-            className="text-sm font-medium text-muted hover:text-foreground"
-          >
-            Capabilities
-          </Link>
-          <Link
-            onClick={closeMenu}
-            href="#workflow"
-            className="text-sm font-medium text-muted hover:text-foreground"
-          >
-            Workflow
-          </Link>
-          <Link
-            onClick={closeMenu}
-            href="#agents"
-            className="text-sm font-medium text-muted hover:text-foreground"
-          >
-            Agents
-          </Link>
-          <Link
-            onClick={closeMenu}
-            href="#workspace"
-            className="text-sm font-medium text-muted hover:text-foreground"
-          >
-            Workspace
-          </Link>
-          <div className="h-[1px] w-full bg-border my-2" />
-          <Link
-            onClick={closeMenu}
-            href="#early-access"
-            className="bg-accent w-full px-5 py-2.5 text-sm font-bold text-black mt-2 text-center"
-          >
-            Get Early Access
-          </Link>
-        </div>
-      )}
+            <div className="px-6 py-4 flex flex-col gap-4">
+              <Link
+                onClick={closeMenu}
+                href="#problem"
+                className="text-sm font-medium text-muted hover:text-foreground transition-colors"
+              >
+                The Problem
+              </Link>
+              <Link
+                onClick={closeMenu}
+                href="#product"
+                className="text-sm font-medium text-muted hover:text-foreground transition-colors"
+              >
+                Capabilities
+              </Link>
+              <Link
+                onClick={closeMenu}
+                href="#workflow"
+                className="text-sm font-medium text-muted hover:text-foreground transition-colors"
+              >
+                Workflow
+              </Link>
+              <Link
+                onClick={closeMenu}
+                href="#agents"
+                className="text-sm font-medium text-muted hover:text-foreground transition-colors"
+              >
+                Agents
+              </Link>
+              <Link
+                onClick={closeMenu}
+                href="#workspace"
+                className="text-sm font-medium text-muted hover:text-foreground transition-colors"
+              >
+                Workspace
+              </Link>
+              <div className="h-[1px] w-full bg-border my-2" />
+              <Link
+                onClick={closeMenu}
+                href="#early-access"
+                className="bg-accent w-full px-5 py-2.5 text-sm font-bold text-black mt-2 text-center hover:brightness-110 transition-all active:scale-95"
+              >
+                Get Early Access
+              </Link>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </nav>
   );
 }
