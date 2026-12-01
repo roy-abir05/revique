@@ -4,7 +4,7 @@ import { StatusQuo } from "@/components/StatusQuo";
 import { CoreCapabilities } from "@/components/CoreCapabilities";
 import { HowItWorks } from "@/components/HowItWorks";
 import { AgentWorkforce } from "@/components/AgentWorkforce";
-// import { UnifiedWorkspace } from "@/components/UnifiedWorkspace";
+import { UnifiedWorkspace } from "@/components/UnifiedWorkspace";
 // import { FinalCTA } from "@/components/FinalCTA";
 // import { Footer } from "@/components/Footer";
 
@@ -17,7 +17,7 @@ export default function Home() {
       <CoreCapabilities />
       <HowItWorks />
       <AgentWorkforce />
-      {/* <UnifiedWorkspace /> */}
+      <UnifiedWorkspace />
       {/* <FinalCTA /> */}
       {/* <Footer /> */}
     </main>
