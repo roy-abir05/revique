@@ -1,6 +1,6 @@
 import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
-// import { ProblemStatement } from "@/components/ProblemStatement";
+import { StatusQuo } from "@/components/StatusQuo";
 // import { CoreCapabilities } from "@/components/CoreCapabilities";
 // import { HowItWorks } from "@/components/HowItWorks";
 // import { AgentWorkforce } from "@/components/AgentWorkforce";
@@ -13,13 +13,13 @@ export default function Home() {
     <main className="bg-background text-foreground selection:bg-accent selection:text-black">
       <Navbar />
       <Hero />
-      {/* <ProblemStatement />
-      <CoreCapabilities />
-      <HowItWorks />
-      <AgentWorkforce />
-      <UnifiedWorkspace />
-      <FinalCTA />
-      <Footer /> */}
+      <StatusQuo />
+      {/* <CoreCapabilities /> */}
+      {/* <HowItWorks /> */}
+      {/* <AgentWorkforce /> */}
+      {/* <UnifiedWorkspace /> */}
+      {/* <FinalCTA /> */}
+      {/* <Footer /> */}
     </main>
   );
 }
