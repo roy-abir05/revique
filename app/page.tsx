@@ -2,7 +2,7 @@ import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
 import { StatusQuo } from "@/components/StatusQuo";
 import { CoreCapabilities } from "@/components/CoreCapabilities";
-// import { HowItWorks } from "@/components/HowItWorks";
+import { HowItWorks } from "@/components/HowItWorks";
 // import { AgentWorkforce } from "@/components/AgentWorkforce";
 // import { UnifiedWorkspace } from "@/components/UnifiedWorkspace";
 // import { FinalCTA } from "@/components/FinalCTA";
@@ -15,7 +15,7 @@ export default function Home() {
       <Hero />
       <StatusQuo />
       <CoreCapabilities />
-      {/* <HowItWorks /> */}
+      <HowItWorks />
       {/* <AgentWorkforce /> */}
       {/* <UnifiedWorkspace /> */}
       {/* <FinalCTA /> */}
