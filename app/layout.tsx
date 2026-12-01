@@ -1,3 +1,4 @@
+// app/layout.tsx
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
@@ -14,7 +15,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Revique | Revenue, reimagined.",
-  description: "The AI-native operating system that discovers opportunities, automates sales workflows, and helps your business close more deals.",
+  description:
+    "The AI-native operating system that discovers opportunities, automates sales workflows, and helps your business close more deals.",
 };
 
 export default function RootLayout({
@@ -25,7 +27,8 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} dark antialiased`}
+      /* Added scroll-smooth here */
+      className={`${geistSans.variable} ${geistMono.variable} dark antialiased scroll-smooth`}
     >
       <body className="bg-background text-foreground min-h-screen flex flex-col">
         {children}
