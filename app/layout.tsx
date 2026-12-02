@@ -14,9 +14,46 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Revique | Revenue, reimagined.",
+  metadataBase: new URL("https://www.revique.in"),
+  title: {
+    default: "Revique | Revenue, reimagined.",
+    template: "%s | Revique",
+  },
   description:
     "The AI-native operating system that discovers opportunities, automates sales workflows, and helps your business close more deals.",
+  keywords: [
+    "AI CRM",
+    "Revenue Operations",
+    "Sales Automation",
+    "B2B SaaS",
+    "AI Sales Agents",
+  ],
+  openGraph: {
+    type: "website",
+    locale: "en_IN",
+    url: "https://www.revique.in",
+    siteName: "Revique",
+    title: "Revique | Your Revenue Engine. Now Autonomous.",
+    description:
+      "The AI-native operating system that discovers opportunities and automates sales workflows.",
+    images: [
+      {
+        url: "/og-image.jpg", // You will need to add a 1200x630 image to your public folder
+        width: 1200,
+        height: 630,
+        alt: "Revique Platform Preview",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Revique | Revenue, reimagined.",
+    description: "The AI-native operating system for modern sales teams.",
+    images: ["/og-image.jpg"],
+  },
+  alternates: {
+    canonical: "/",
+  },
 };
 
 export default function RootLayout({
@@ -27,7 +64,6 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      /* Added scroll-smooth here */
       className={`${geistSans.variable} ${geistMono.variable} dark antialiased scroll-smooth`}
     >
       <body className="bg-background text-foreground min-h-screen flex flex-col">
