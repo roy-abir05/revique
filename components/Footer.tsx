@@ -24,17 +24,17 @@ export function Footer() {
             </p>
           </div>
 
-          {/* Minimal Links (Mapping exactly to active page sections) */}
-          <div className="flex gap-12 sm:gap-24">
+          {/* Minimal Links */}
+          <div className="flex flex-wrap gap-12 sm:gap-24">
             <div>
-              <h3 className="text-sm font-bold text-foreground mb-4">
+              <h3 className="mb-4 text-sm font-bold text-foreground">
                 Explore
               </h3>
               <ul className="space-y-3 text-sm text-muted">
                 <li>
                   <Link
                     href="#problem"
-                    className="hover:text-foreground transition-colors"
+                    className="transition-colors hover:text-foreground"
                   >
                     The Problem
                   </Link>
@@ -42,7 +42,7 @@ export function Footer() {
                 <li>
                   <Link
                     href="#product"
-                    className="hover:text-foreground transition-colors"
+                    className="transition-colors hover:text-foreground"
                   >
                     Capabilities
                   </Link>
@@ -50,30 +50,23 @@ export function Footer() {
                 <li>
                   <Link
                     href="#workflow"
-                    className="hover:text-foreground transition-colors"
+                    className="transition-colors hover:text-foreground"
                   >
                     Workflow
                   </Link>
                 </li>
-                <li>
-                  <Link
-                    href="/careers"
-                    className="hover:text-foreground transition-colors"
-                  >
-                    Careers
-                  </Link>
-                </li>
               </ul>
             </div>
+
             <div>
-              <h3 className="text-sm font-bold text-foreground mb-4">
+              <h3 className="mb-4 text-sm font-bold text-foreground">
                 Platform
               </h3>
               <ul className="space-y-3 text-sm text-muted">
                 <li>
                   <Link
                     href="#agents"
-                    className="hover:text-foreground transition-colors"
+                    className="transition-colors hover:text-foreground"
                   >
                     Agents
                   </Link>
@@ -81,7 +74,7 @@ export function Footer() {
                 <li>
                   <Link
                     href="#workspace"
-                    className="hover:text-foreground transition-colors"
+                    className="transition-colors hover:text-foreground"
                   >
                     Workspace
                   </Link>
@@ -89,10 +82,26 @@ export function Footer() {
                 <li>
                   <Link
                     href="#early-access"
-                    className="text-accent hover:brightness-125 transition-all"
+                    className="text-accent transition-all hover:brightness-125"
                   >
                     Get Early Access
                   </Link>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 className="mb-4 text-sm font-bold text-foreground">
+                Connect
+              </h3>
+              <ul className="space-y-3 text-sm text-muted">
+                <li>
+                  <a
+                    href="mailto:sagar.panigrahi@revique.in"
+                    className="transition-colors hover:text-foreground"
+                  >
+                    Contact Us
+                  </a>
                 </li>
               </ul>
             </div>
@@ -100,9 +109,9 @@ export function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="border-t border-border pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+        <div className="flex flex-col items-center justify-between gap-4 border-t border-border pt-8 sm:flex-row">
           <p className="text-xs text-muted">
-            &copy; 2026 Revique Inc. All rights reserved.
+            &copy; {new Date().getFullYear()} Revique Inc. All rights reserved.
           </p>
           <div className="flex gap-6 text-xs text-muted">
             <span className="cursor-not-allowed opacity-50">
