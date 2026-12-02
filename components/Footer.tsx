@@ -111,7 +111,7 @@ export function Footer() {
         {/* Bottom Bar */}
         <div className="flex flex-col items-center justify-between gap-4 border-t border-border pt-8 sm:flex-row">
           <p className="text-xs text-muted">
-            &copy; {new Date().getFullYear()} Revique Inc. All rights reserved.
+            &copy; 2026 Revique Inc. All rights reserved.
           </p>
           <div className="flex gap-6 text-xs text-muted">
             <span className="cursor-not-allowed opacity-50">
