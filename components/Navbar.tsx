@@ -2,7 +2,7 @@
 "use client";
 
 import Link from "next/link";
-import Image from 'next/image'
+import Image from "next/image";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -63,11 +63,21 @@ export function Navbar() {
           </Link>
         </div>
 
-        {/* CTAs */}
-        <div className="hidden md:flex items-center gap-4">
+        {/* CTAs & Hiring Badge */}
+        <div className="hidden md:flex items-center gap-5">
+          <Link
+            href="/careers"
+            className="flex items-center gap-2 text-xs font-mono font-bold text-secondary-accent border border-secondary-accent/30 bg-secondary-accent/10 px-3 py-1.5 hover:bg-secondary-accent/20 transition-colors"
+          >
+            <span className="relative flex h-2 w-2">
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-accent opacity-75"></span>
+              <span className="relative inline-flex rounded-full h-2 w-2 bg-secondary-accent"></span>
+            </span>
+            We're Hiring
+          </Link>
           <Link
             href="#early-access"
-            className="bg-accent px-5 py-2.5 text-sm font-bold text-black transition-all hover:brightness-110 active:scale-95"
+            className="bg-accent px-5 py-2.5 text-sm font-bold text-background transition-all hover:brightness-110 active:scale-95"
           >
             Get Early Access
           </Link>
@@ -109,7 +119,7 @@ export function Navbar() {
         </div>
       </div>
 
-      {/* Mobile Menu Dropdown (Animated Drawer) */}
+      {/* Mobile Menu Dropdown */}
       <AnimatePresence>
         {isMobileMenuOpen && (
           <motion.div
@@ -155,11 +165,24 @@ export function Navbar() {
               >
                 Workspace
               </Link>
+
               <div className="h-[1px] w-full bg-border my-2" />
+
+              <Link
+                onClick={closeMenu}
+                href="/careers"
+                className="flex items-center justify-center gap-2 text-sm font-bold text-secondary-accent border border-secondary-accent/30 bg-secondary-accent/10 py-2.5"
+              >
+                <span className="relative flex h-2 w-2">
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-accent opacity-75"></span>
+                  <span className="relative inline-flex rounded-full h-2 w-2 bg-secondary-accent"></span>
+                </span>
+                We're Hiring in Kolkata
+              </Link>
               <Link
                 onClick={closeMenu}
                 href="#early-access"
-                className="bg-accent w-full px-5 py-2.5 text-sm font-bold text-black mt-2 text-center hover:brightness-110 transition-all active:scale-95"
+                className="bg-accent w-full py-2.5 text-sm font-bold text-background text-center hover:brightness-110 transition-all active:scale-95"
               >
                 Get Early Access
               </Link>

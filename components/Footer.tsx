@@ -55,6 +55,14 @@ export function Footer() {
                     Workflow
                   </Link>
                 </li>
+                <li>
+                  <Link
+                    href="/careers"
+                    className="hover:text-foreground transition-colors"
+                  >
+                    Careers
+                  </Link>
+                </li>
               </ul>
             </div>
             <div>
